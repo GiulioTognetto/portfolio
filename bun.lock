@@ -18,7 +18,7 @@
         "@takumi-rs/core": "^2.16.2",
         "@takumi-rs/wasm": "^2.15.1",
         "@tresjs/cientos": "^5.9.3",
-        "@tresjs/core": "^5.9.2",
+        "@tresjs/core": "^5.12.0",
         "@tresjs/nuxt": "^5.8.1",
         "gsap": "^3.15.0",
         "nitro-cloudflare-dev": "^0.2.2",
@@ -821,7 +821,7 @@
 
     "@tresjs/cientos": ["@tresjs/cientos@5.9.3", "", { "dependencies": { "@vueuse/core": "^15.0.0", "camera-controls": "^3.1.2", "stats-gl": "^4.2.3", "stats.js": "^0.17.0", "three-custom-shader-material": "^6.4.0", "three-mesh-bvh": "^0.9.14", "three-stdlib": "^2.36.1" }, "peerDependencies": { "@tresjs/core": "^5.9.1", "three": ">=0.133", "vue": ">=3.5.17" } }, "sha512-/JxvI/bh01fPhaGyDAFycshvZE+ePDkl5cvw7+M7OwKtguJFwBGJ6xpB6Xi9MglzelY4UgcU16o6Z5D8kZeswA=="],
 
-    "@tresjs/core": ["@tresjs/core@5.9.2", "", { "dependencies": { "@pmndrs/pointer-events": "^6.6.30", "@vue/devtools-api": "^8.2.1", "@vueuse/core": "^15.0.0", "radashi": "^12.9.6" }, "peerDependencies": { "three": ">=0.133", "vue": ">=3.4" } }, "sha512-Qm2bCn7eG3O83e0u5DTrEIQh+7IzVa+CRqdbbIuMblCPuY/siUC4XC12cdk4OvUaaQrW0T3vJszL5E283SSmpQ=="],
+    "@tresjs/core": ["@tresjs/core@5.12.0", "", { "dependencies": { "@pmndrs/pointer-events": "^6.6.30", "@vue/devtools-api": "^8.2.1", "@vueuse/core": "^15.0.0", "radashi": "^12.9.6" }, "peerDependencies": { "three": ">=0.133", "vue": ">=3.4" } }, "sha512-/rgHB6IFQURu7+A1RmZAKCSmANe5O6MHTtnI3iu+uhVHxrdm+YXGMZ3rpY2v0FQVSscf6ZfkP2W5cVkmeNQTWQ=="],
 
     "@tresjs/nuxt": ["@tresjs/nuxt@5.8.1", "", { "dependencies": { "@nuxt/kit": "^4.5.2", "@nuxt/ui": "^4.11.0", "@tresjs/core": "5.10.1", "defu": "^6.1.7", "mlly": "^1.8.2", "ohash": "^2.0.12", "pkg-types": "^2.3.2", "sirv": "^3.0.2", "vite-plugin-glsl": "^1.6.1" }, "peerDependencies": { "three": ">=0.133" } }, "sha512-n+fhbZrbtTPkX+ukg0E0gBH7JQ4nn+/mYJ7exyVzhYep4D3OfJF9BI1TZ3wgrcOIzxnU1R+ySsPoHBtjH2p5DQ=="],
 
